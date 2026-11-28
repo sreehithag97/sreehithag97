@@ -4,6 +4,10 @@ I’m a full-stack developer building web interfaces, APIs, and tools that make 
 
 ## Featured projects
 
+**Release Room** is a release planning and rollback simulator for three fictional workflows inspired by my experience. Explore dependency stages, inspect downstream impact, and export a run report.
+
+[Open Release Room](https://sreehithag97.github.io/release-room/) · [Read the source](https://github.com/sreehithag97/release-room)
+
 **Ask Sreehitha** is an interactive portfolio assistant. Ask about my projects and inspect the sources behind each answer. The JavaScript retrieval engine powers both the browser demo and a Node.js API.
 
 [Try the live demo](https://sreehithag97.github.io/ask-sreehitha/) · [Read the source](https://github.com/sreehithag97/ask-sreehitha)
