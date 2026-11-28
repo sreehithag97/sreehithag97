@@ -2,11 +2,15 @@
 
 I’m a full-stack developer building web interfaces, APIs, and tools that make it easier to understand what software is doing.
 
-## Featured project
+## Featured projects
 
 **Ask Sreehitha** is an interactive portfolio assistant. Ask about my projects and inspect the sources behind each answer. The JavaScript retrieval engine powers both the browser demo and a Node.js API.
 
 [Try the live demo](https://sreehithag97.github.io/ask-sreehitha/) · [Read the source](https://github.com/sreehithag97/ask-sreehitha)
+
+**Signal Route** is an engineering puzzle inspired by my work in higher education, mortgage technology, and healthcare. Its reusable JavaScript package plans parallel tasks and explains what is blocked.
+
+[Play Signal Route](https://sreehithag97.github.io/signal-route/) · [Install the planner](https://github.com/sreehithag97/signal-route#reuse-the-dependency-planner)
 
 ## More projects
 
