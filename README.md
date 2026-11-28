@@ -1,10 +1,16 @@
 # Sreehitha Gangula
 
-I’m building React interfaces, reusable CSS components, and small developer tools. My current portfolio explores how to make interface motion easier to tune and issue triage easier to review.
+I’m a full-stack developer building web interfaces, APIs, and tools that make it easier to understand what software is doing.
 
-## Selected projects
+## Featured project
 
-- **[Motion Workbench](https://github.com/sreehithag97/motion-workbench)** — A React playground for comparing easing curves, experimenting with duration, and generating transition CSS. It supports reduced motion and includes themeable React components.
-- **[Issue Triage Workbench](https://github.com/sreehithag97/issue-triage-workbench)** — A Node.js workflow that proposes labels with evidence and checks bug reports for missing reproduction details.
+**Ask Sreehitha** is an interactive portfolio assistant. Ask about my projects and inspect the sources behind each answer. The JavaScript retrieval engine powers both the browser demo and a Node.js API.
+
+[Try the live demo](https://sreehithag97.github.io/ask-sreehitha/) · [Read the source](https://github.com/sreehithag97/ask-sreehitha)
+
+## More projects
+
+- [Motion Workbench](https://github.com/sreehithag97/motion-workbench) — A React playground for CSS transitions with reusable UI components and reduced-motion support.
+- [Issue Triage Workbench](https://github.com/sreehithag97/issue-triage-workbench) — A Node.js workflow that suggests issue labels with evidence and identifies missing bug-report details.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/sreehitha-gangula-57425712b/)
